@@ -1,0 +1,57 @@
+.brand-detail {
+  &-container {
+    @media screen and (min-width: 576px) {
+      display: flex;
+      gap: 50px;
+    }
+
+    @media screen and (min-width: 1200px) {
+      align-items: center;
+    }
+  }
+
+  &-image {
+    width: 100%;
+    vertical-align: top;
+    border-radius: 20px;
+
+    &-container {
+      @media screen and (min-width: 576px) {
+        flex: 1;
+      }
+    }
+  }
+
+  &-list {
+    margin: 50px 0 0 0;
+
+    @media screen and (min-width: 576px) {
+      flex: 1;
+      margin: 0;
+    }
+  }
+
+  &-item {
+    &:not(:last-child) {
+      margin-bottom: 50px;
+    }
+
+    &-subtitle {
+      font-family: "Bodoni Moda", serif;
+      text-transform: uppercase;
+      color: #57a3d9;
+      display: block;
+      font-size: 16px;
+    }
+
+    &-title {
+      font-size: 20px;
+      font-family: "Pretendard-Light", sans-serif;
+      margin-bottom: 15px;
+    }
+
+    &-description {
+      margin: 0;
+    }
+  }
+}

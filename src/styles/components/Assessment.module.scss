@@ -1,0 +1,46 @@
+.assessment {
+  &-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  &-item {
+    width: calc(100% - 12px);
+    border-radius: 20px;
+    border: 1px solid #57a3d9;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    min-height: 120px;
+    text-align: center;
+    transition: all .5s;
+
+    @media screen and (min-width: 576px) {
+      width: calc(50% - 12px);
+    }
+
+    @media screen and (min-width: 992px) {
+      width: calc(25% - 12px);
+
+      &:hover {
+        box-shadow: 0 5px 15px rgba(0, 0, 0, .2);
+      }
+    }
+  }
+
+  &-title {
+    display: block;
+  }
+
+  &-description {
+    margin: 5px 0 0 0;
+  }
+}

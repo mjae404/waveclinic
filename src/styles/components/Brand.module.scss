@@ -1,0 +1,34 @@
+.brand {
+  &-image {
+    width: 100%;
+    vertical-align: top;
+    border-radius: 20px;
+
+    &-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      gap: 10px;
+
+      @media screen and (min-width: 576px) {
+        display: flex;
+        gap: 30px;
+      }
+
+      @media screen and (min-width: 1200px) {
+        gap: 50px;
+      }
+    }
+
+    &-item {
+      flex: 1;
+      border-radius: 20px;
+
+      @media screen and (min-width: 576px) {
+        flex: 1;
+      }
+    }
+  }
+
+}

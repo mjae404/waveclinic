@@ -1,0 +1,64 @@
+.blind {
+  overflow: hidden;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  clip: rect(1px 1px 1px 1px);
+  -webkit-clip-path: inset(50%);
+  clip-path: inset(50%);
+}
+
+.section {
+  padding: 80px 20px;
+  box-sizing: border-box;
+
+  @media screen and (min-width: 1200px) {
+    padding: 100px 0;
+    margin: 0 auto;
+    max-width: 1200px;
+    width: 100%;
+  }
+
+  &-title {
+    font-size: 16px;
+    font-family: "Pretendard-Light", sans-serif;
+    text-align: center;
+    margin: 0 0 20px 0;
+
+    &::before {
+      display: block;
+      width: 30px;
+      height: 30px;
+      margin: 0 auto 5px;
+      background: url("../assets/images/symbol.png") no-repeat center center / contain;
+      content: '';
+    }
+  }
+
+  &-subtitle {
+    text-align: center;
+    display: block;
+    font-size: 24px;
+    font-family: "BookkMyungjo-Bd", Serif;
+    margin: 0 0 40px 0;
+
+    @media screen and (min-width: 576px) {
+      font-size: 28px;
+    }
+  }
+
+  &-description {
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+
+    &:not(:last-of-type) {
+      margin: 0 auto 20px auto;
+    }
+
+    &:last-of-type {
+      margin: 0 auto 50px auto;
+    }
+  }
+}

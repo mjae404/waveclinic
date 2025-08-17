@@ -1,0 +1,79 @@
+.profile {
+  &-container {
+    @media screen and (min-width: 576px) {
+      display: flex;
+      gap: 50px;
+    }
+
+    @media screen and (min-width: 1200px) {
+      align-items: center;
+    }
+  }
+
+  &-image {
+    width: 100%;
+    vertical-align: top;
+    border-radius: 20px;
+
+    &-container {
+      @media screen and (min-width: 576px) {
+        flex: 1;
+      }
+    }
+  }
+
+  &-description-container {
+    margin-top: 50px;
+
+    @media screen and (min-width: 576px) {
+      flex: 1;
+      margin-top: 0;
+    }
+  }
+
+  &-title {
+    font-size: 32px;
+
+    &-container {
+      margin-bottom: 20px;
+    }
+
+    &-sub-text {
+      display: block;
+      color: #57a3d9;
+    }
+  }
+
+  &-info {
+    &-item:not(:last-child) {
+      margin-bottom: 30px;
+    }
+
+    &-title {
+      display: block;
+      margin-bottom: 15px;
+      font-size: 20px;
+      border-bottom: 1px solid #57a3d9;
+    }
+
+    &-text {
+      margin: 0;
+      padding-left: 20px;
+      position: relative;
+
+      &:not(:last-child) {
+        margin-bottom: 5px;
+      }
+
+      &::before {
+        position: absolute;
+        top: 12px;
+        left: 0;
+        width: 10px;
+        height: 1px;
+        background-color: #57a3d9;
+        content: "";
+      }
+    }
+  }
+}
